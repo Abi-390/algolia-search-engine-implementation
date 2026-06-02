@@ -17,8 +17,3 @@ libraryDependencies ++= Seq(
 )
 
 
-// Adds additional packages into Twirl
-//TwirlKeys.templateImports += "com.algolia.controllers._"
-
-// Adds additional packages into conf/routes
-// play.sbt.routes.RoutesKeys.routesImport += "com.algolia.binders._"

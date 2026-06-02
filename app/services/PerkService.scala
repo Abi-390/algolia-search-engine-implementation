@@ -17,7 +17,7 @@ class PerkService @Inject()(config: Configuration)(implicit ex:ExecutionContext)
   import ctx._
 
   private val appId = config.get[String]("algolia.appId")
-  private val apiKey = config.get[String]("algolia.apikey")
+  private val apiKey = config.get[String]("algolia.apiKey")
   private val indexName = config.get[String]("algolia.indexName")
 
   private val algoliaClient = new SearchClient(appId,apiKey)
